@@ -92,7 +92,7 @@
 
 **สูตรการคำนวณ**
 
-$$Q = \text{fanSpeed} \times \text{AIRFLOW\_PER\_LEVEL\_M3\_PER\_HOUR}$$
+$$Q = \text{fanSpeed} \times \text{AIRFLOW\PER\LEVEL\M3\PER\HOUR}$$
 
 $$\text{air changes} = \frac{Q \times t_{\text{actual}}}{V_{\text{room}}}$$
 
